@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**Yahia125/Yahia125** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Yahia, a second-year Computer Science student at ENSTA Algeria.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🎓 Second-year Computer Science Student
+- 💻 Interested in Front-End Development
+- 🔒 Aspiring Cybersecurity Engineer
+- 🌱 Currently learning JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+
+## 🎯 Goals
+- Learn React
+- Learn TypeScript
+- Build full-stack applications
+- Specialize in Cybersecurity
+
+## 📫 Connect with me
+- Portfolio (Coming Soon)
+- LinkedIn (Coming Soon)
